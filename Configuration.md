@@ -1,3 +1,26 @@
+- [Functionality](#functionality)
+  - [Refresh Rate](#refresh-rate)
+  - [Transparency](#transparency)
+  - [No Idle](#no-idle)
+  - [Fullscreen](#fullscreen)
+- [Cursor Settings](#cursor-settings)
+  - [Animation Length](#animation-length)
+  - [Animation Trail Length](#animation-trail-length)
+- [Cursor Particles](#cursor-particles)
+  - [Railgun](#railgun)
+  - [Torpedo](#torpedo)
+  - [Pixiedust](#pixiedust)
+  - [Sonic Boom](#sonic-boom)
+  - [Ripple](#ripple)
+  - [Wireframe](#wireframe)
+- [Particle Settings](#particle-settings)
+  - [Opacity](#particle-opacity)
+  - [Lifetime](#particle-lifetime)
+  - [Density](#particle-density)
+  - [Speed](#particle-speed)
+  - [Phase](#particle-phase)
+  - [Curl](#particle-curl)
+
 Neovide supports settings via global variables with a neovide prefix. They enable configuring many parts of the editor and support dynamically changing them at runtime.
 
 # Functionality
@@ -111,3 +134,55 @@ let g:neovide_cursor_vfx_mode = "ripple"
 ```
 let g:neovide_cursor_vfx_mode = "wireframe"
 ```
+
+# Particle Settings
+
+Options for configuring the particle generation and behavior.
+
+## Particle Opacity
+
+```
+let g:neovide_cursor_vfx_opacity=200.0
+```
+
+Sets the transparency of the generated particles.
+
+### Particle Lifetime
+
+```
+let g:neovide_cursor_vfx_particle_lifetime=1.2
+```
+
+Sets the amount of time the generated particles should survive.
+
+### Particle Density
+
+```
+let g:neovide_cursor_vfx_particle_density=7.0
+```
+
+Sets the number of generated particles.
+
+### Particle Speed
+
+```
+let g:neovide_cursor_vfx_particle_speed=10.0
+```
+
+Sets the speed of particle movement.
+
+### Particle Phase
+
+```
+let g:neovide_cursor_vfx_particle_phase=1.5
+```
+
+Sets ... the phase? I'm not sure. Go poke @jonvaldes to figure out what it does.
+
+### Particle Curl
+
+```
+let g:neovide_cursor_vfx_particle_curl=1.0
+```
+
+Sets the ... I guess curl. I believe it has something to do with how the particles rotate in the Railgun trail. Again, go bug @jonvaldes.
