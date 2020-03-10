@@ -14,6 +14,8 @@ Setting `g:neovide_refresh_rate to a positive integer will set the refresh rate 
 let g:neovide_transparency=0.8
 ```
 
+[[https://github.com/kethku/neovide/repository/blob/master/assets/Transparency.png]]
+
 Setting `g:neovide_transparency` to a value between 0.0 and 1.0 will set the opacity of the window to that value.
 
 ## No Idle
