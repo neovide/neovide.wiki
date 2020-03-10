@@ -36,7 +36,7 @@ let g:neovide_fullscreen=v:true
 
 Setting `g:neovide_fullscreen` to a boolean value will set whether the app should take up the entire screen. This uses the so called "windowed fullscreen" mode that is sometimes used in games which want quick window switching.
 
-# Cursor
+# Cursor Settings
 
 ## Animation Length
 
@@ -59,3 +59,55 @@ let g:neovide_cursor_trail_length=0.8
 ```
 
 Setting `g:neovide_cursor_trail_length` determines how much the trail of the cursor lags behind the front edge.
+
+# Cursor Particles
+
+There are a number of vfx modes you can enable which produce particles behind the cursor. These are enabled by setting `g:neovide_cursor_vfx_mode` to one of the following constants.
+
+## Railgun
+
+[[https://github.com/Kethku/neovide/blob/master/assets/Railgun.gif]]
+
+```
+let g:neovide_cursor_vfx_mode = "railgun"
+```
+
+## Torpedo
+
+[[https://github.com/Kethku/neovide/blob/master/assets/Torpedo.gif]]
+
+```
+let g:neovide_cursor_vfx_mode = "torpedo"
+```
+
+## Pixiedust
+
+[[https://github.com/Kethku/neovide/blob/master/assets/Pixiedust.gif]]
+
+```
+let g:neovide_cursor_vfx_mode = "pixiedust"
+```
+
+## Sonic Boom
+
+[[https://github.com/Kethku/neovide/blob/master/assets/Sonicboom.gif]]
+
+```
+let g:neovide_cursor_vfx_mode = "sonicboom"
+```
+
+## Ripple
+
+[[https://github.com/Kethku/neovide/blob/master/assets/Ripple.gif]]
+
+```
+let g:neovide_cursor_vfx_mode = "ripple"
+```
+
+## Wireframe
+
+[[https://github.com/Kethku/neovide/blob/master/assets/Wireframe.gif]]
+
+```
+let g:neovide_cursor_vfx_mode = "wireframe"
+```
