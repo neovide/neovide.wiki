@@ -1,5 +1,7 @@
 Neovide supports settings via global variables with a neovide prefix. They enable configuring many parts of the editor and support dynamically changing them at runtime.
 
+# Functionality
+
 ## Refresh Rate
 
 ```
@@ -33,3 +35,27 @@ let g:neovide_fullscreen=v:true
 ```
 
 Setting `g:neovide_fullscreen` to a boolean value will set whether the app should take up the entire screen. This uses the so called "windowed fullscreen" mode that is sometimes used in games which want quick window switching.
+
+# Cursor
+
+## Animation Length
+
+[[https://github.com/Kethku/neovide/blob/master/assets/ShortCursorAnimationLength.gif]]
+[[https://github.com/Kethku/neovide/blob/master/assets/LongCursorAnimationLength.gif]]
+
+```
+let g:neovide_cursor_animation_length=0.13
+```
+
+Setting `g:neovide_cursor_animation_length` determines the time it takes for the cursor to complete it's animation in seconds.
+
+## Animation Trail Length
+
+[[https://github.com/Kethku/neovide/blob/master/assets/ShortCursorTrailLength.gif]]
+[[https://github.com/Kethku/neovide/blob/master/assets/LongCursorTrailLength.gif]]
+
+```
+let g:neovide_cursor_trail_length=0.8
+```
+
+Setting `g:neovide_cursor_trail_length` determines how much the trail of the cursor lags behind the front edge.
