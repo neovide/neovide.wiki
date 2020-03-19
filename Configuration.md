@@ -4,6 +4,7 @@
   - [No Idle](#no-idle)
   - [Fullscreen](#fullscreen)
 - [Cursor Settings](#cursor-settings)
+  - [Antialiasing](#antialiasing)
   - [Animation Length](#animation-length)
   - [Animation Trail Length](#animation-trail-length)
 - [Cursor Particles](#cursor-particles)
@@ -60,6 +61,14 @@ let g:neovide_fullscreen=v:true
 Setting `g:neovide_fullscreen` to a boolean value will set whether the app should take up the entire screen. This uses the so called "windowed fullscreen" mode that is sometimes used in games which want quick window switching.
 
 # Cursor Settings
+
+## Antialiasing
+
+```
+let g:neovide_cursor_antialiasing=v:true
+```
+
+Enables or disables antialiasing of the cursor quad. Disabling may fix some cursor visual issues.
 
 ## Animation Length
 
