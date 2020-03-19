@@ -4,9 +4,9 @@
   - [No Idle](#no-idle)
   - [Fullscreen](#fullscreen)
 - [Cursor Settings](#cursor-settings)
-  - [Antialiasing](#antialiasing)
   - [Animation Length](#animation-length)
   - [Animation Trail Length](#animation-trail-length)
+  - [Antialiasing](#antialiasing)
 - [Cursor Particles](#cursor-particles)
   - [Railgun](#railgun)
   - [Torpedo](#torpedo)
@@ -62,14 +62,6 @@ Setting `g:neovide_fullscreen` to a boolean value will set whether the app shoul
 
 # Cursor Settings
 
-## Antialiasing
-
-```
-let g:neovide_cursor_antialiasing=v:true
-```
-
-Enables or disables antialiasing of the cursor quad. Disabling may fix some cursor visual issues.
-
 ## Animation Length
 
 [[https://github.com/Kethku/neovide/blob/master/assets/ShortCursorAnimationLength.gif]]
@@ -91,6 +83,14 @@ let g:neovide_cursor_trail_length=0.8
 ```
 
 Setting `g:neovide_cursor_trail_length` determines how much the trail of the cursor lags behind the front edge.
+
+## Antialiasing
+
+```
+let g:neovide_cursor_antialiasing=v:true
+```
+
+Enables or disables antialiasing of the cursor quad. Disabling may fix some cursor visual issues.
 
 # Cursor Particles
 
