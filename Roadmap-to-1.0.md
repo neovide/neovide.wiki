@@ -1,8 +1,10 @@
 # Under Construction
 
-## Points in Consideration
-* windowing system
+## Maintenance
+* builds for winit, sdl2, and whatever else
 * telemetry for bug tracking
-* graphics features
-* tech debt
+* better dependency tree. Currently lots of circular dependencies. Maybe get rid of lazy_static?
+
+## New Features
+* blurred floating window background
 * plugin system
