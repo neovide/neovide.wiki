@@ -22,6 +22,16 @@
     - [Speed](#particle-speed)
     - [Phase](#particle-phase)
     - [Curl](#particle-curl)
+- [Command Arguments](#command-arguments)
+  - [Information](#information)
+    - [Version](#version)
+    - [Help](#help)
+  - [Functionality](#functionality)
+    - [MultiGrid](#multiGrid)
+    - [Geometry](#geometry)
+    - [Disowned](#disowned)
+    - [WSL](#wsl)
+    - [Log File](#log-file)
 
 # Global Vim Settings
 
@@ -203,5 +213,62 @@ Sets the ... I guess curl. I believe it has something to do with how the particl
 
 Neovide supports a few command line arguments for effecting things which couldn't be set using normal vim variables.
 
+## Information
 
+### Version
 
+```
+--version or -v
+```
+
+Prints the current version of neovide.
+
+### Help
+
+```
+--help or -h
+```
+
+Prints details about neovide. This will be a help page eventually.
+
+## Functionality
+
+### MultiGrid
+
+```
+--multigrid or an environment variable declared named "NeovideMultiGrid"
+```
+
+This enables neovim's multigrid functionality which will also enable floating window blurred backgrounds and window animations. For now this is disabled due to some mouse input bugs upstream.
+
+### Geometry
+
+```
+--geometry=<width>x<height>
+```
+
+Sets the initial neovide window size in characters.
+
+### Disowned
+
+```
+--disowned
+```
+
+Immediately launches a separate copy of neovide and exits. This disowns the app if it is owned by the console on some platforms.
+
+### WSL
+
+```
+--wsl
+```
+
+Runs neovim from inside wsl rather than as a normal executable.
+
+### Log File
+
+```
+--log
+```
+
+Enables the log file for debugging purposes. This will write a file next to the executable containing trace events which may help debug an issue.
