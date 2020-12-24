@@ -1,32 +1,35 @@
-- [Functionality](#functionality)
-  - [Refresh Rate](#refresh-rate)
-  - [Transparency](#transparency)
-  - [No Idle](#no-idle)
-  - [Fullscreen](#fullscreen)
-- [Cursor Settings](#cursor-settings)
-  - [Animation Length](#animation-length)
-  - [Animation Trail Length](#animation-trail-length)
-  - [Antialiasing](#antialiasing)
-- [Cursor Particles](#cursor-particles)
-  - [Railgun](#railgun)
-  - [Torpedo](#torpedo)
-  - [Pixiedust](#pixiedust)
-  - [Sonic Boom](#sonic-boom)
-  - [Ripple](#ripple)
-  - [Wireframe](#wireframe)
-- [Particle Settings](#particle-settings)
-  - [Opacity](#particle-opacity)
-  - [Lifetime](#particle-lifetime)
-  - [Density](#particle-density)
-  - [Speed](#particle-speed)
-  - [Phase](#particle-phase)
-  - [Curl](#particle-curl)
+- [Global Vim Settings](#global-vim-settings)
+  - [Functionality](#functionality)
+    - [Refresh Rate](#refresh-rate)
+    - [Transparency](#transparency)
+    - [No Idle](#no-idle)
+    - [Fullscreen](#fullscreen)
+  - [Cursor Settings](#cursor-settings)
+    - [Animation Length](#animation-length)
+    - [Animation Trail Length](#animation-trail-length)
+    - [Antialiasing](#antialiasing)
+  - [Cursor Particles](#cursor-particles)
+    - [Railgun](#railgun)
+    - [Torpedo](#torpedo)
+    - [Pixiedust](#pixiedust)
+    - [Sonic Boom](#sonic-boom)
+    - [Ripple](#ripple)
+    - [Wireframe](#wireframe)
+  - [Particle Settings](#particle-settings)
+    - [Opacity](#particle-opacity)
+    - [Lifetime](#particle-lifetime)
+    - [Density](#particle-density)
+    - [Speed](#particle-speed)
+    - [Phase](#particle-phase)
+    - [Curl](#particle-curl)
+
+# Global Vim Settings
 
 Neovide supports settings via global variables with a neovide prefix. They enable configuring many parts of the editor and support dynamically changing them at runtime.
 
-# Functionality
+## Functionality
 
-## Refresh Rate
+### Refresh Rate
 
 ```
 let g:neovide_refresh_rate=140
@@ -34,7 +37,7 @@ let g:neovide_refresh_rate=140
 
 Setting `g:neovide_refresh_rate to a positive integer will set the refresh rate of the app. This is limited by the refresh rate of your physical hardware, but can be lowered to increase battery life.
 
-## Transparency
+### Transparency
 
 ```
 let g:neovide_transparency=0.8
@@ -44,7 +47,7 @@ let g:neovide_transparency=0.8
 
 Setting `g:neovide_transparency` to a value between 0.0 and 1.0 will set the opacity of the window to that value.
 
-## No Idle
+### No Idle
 
 ```
 let g:neovide_no_idle=v:true
@@ -52,7 +55,7 @@ let g:neovide_no_idle=v:true
 
 Setting `g:neovide_no_idle` to a boolean value will force neovide to redraw all the time. This can be a quick hack if animations appear to stop too early.
 
-## Fullscreen
+### Fullscreen
 
 ```
 let g:neovide_fullscreen=v:true
@@ -60,9 +63,9 @@ let g:neovide_fullscreen=v:true
 
 Setting `g:neovide_fullscreen` to a boolean value will set whether the app should take up the entire screen. This uses the so called "windowed fullscreen" mode that is sometimes used in games which want quick window switching.
 
-# Cursor Settings
+## Cursor Settings
 
-## Animation Length
+### Animation Length
 
 [[https://github.com/Kethku/neovide/blob/master/assets/ShortCursorAnimationLength.gif]]
 [[https://github.com/Kethku/neovide/blob/master/assets/LongCursorAnimationLength.gif]]
@@ -73,7 +76,7 @@ let g:neovide_cursor_animation_length=0.13
 
 Setting `g:neovide_cursor_animation_length` determines the time it takes for the cursor to complete it's animation in seconds.
 
-## Animation Trail Length
+### Animation Trail Length
 
 [[https://github.com/Kethku/neovide/blob/master/assets/ShortCursorTrailLength.gif]]
 [[https://github.com/Kethku/neovide/blob/master/assets/LongCursorTrailLength.gif]]
@@ -84,7 +87,7 @@ let g:neovide_cursor_trail_length=0.8
 
 Setting `g:neovide_cursor_trail_length` determines how much the trail of the cursor lags behind the front edge.
 
-## Antialiasing
+### Antialiasing
 
 ```
 let g:neovide_cursor_antialiasing=v:true
@@ -92,11 +95,11 @@ let g:neovide_cursor_antialiasing=v:true
 
 Enables or disables antialiasing of the cursor quad. Disabling may fix some cursor visual issues.
 
-# Cursor Particles
+## Cursor Particles
 
 There are a number of vfx modes you can enable which produce particles behind the cursor. These are enabled by setting `g:neovide_cursor_vfx_mode` to one of the following constants.
 
-## Railgun
+### Railgun
 
 [[https://github.com/Kethku/neovide/blob/master/assets/Railgun.gif]]
 
@@ -104,7 +107,7 @@ There are a number of vfx modes you can enable which produce particles behind th
 let g:neovide_cursor_vfx_mode = "railgun"
 ```
 
-## Torpedo
+### Torpedo
 
 [[https://github.com/Kethku/neovide/blob/master/assets/Torpedo.gif]]
 
@@ -112,7 +115,7 @@ let g:neovide_cursor_vfx_mode = "railgun"
 let g:neovide_cursor_vfx_mode = "torpedo"
 ```
 
-## Pixiedust
+### Pixiedust
 
 [[https://github.com/Kethku/neovide/blob/master/assets/Pixiedust.gif]]
 
@@ -120,7 +123,7 @@ let g:neovide_cursor_vfx_mode = "torpedo"
 let g:neovide_cursor_vfx_mode = "pixiedust"
 ```
 
-## Sonic Boom
+### Sonic Boom
 
 [[https://github.com/Kethku/neovide/blob/master/assets/Sonicboom.gif]]
 
@@ -128,7 +131,7 @@ let g:neovide_cursor_vfx_mode = "pixiedust"
 let g:neovide_cursor_vfx_mode = "sonicboom"
 ```
 
-## Ripple
+### Ripple
 
 [[https://github.com/Kethku/neovide/blob/master/assets/Ripple.gif]]
 
@@ -136,7 +139,7 @@ let g:neovide_cursor_vfx_mode = "sonicboom"
 let g:neovide_cursor_vfx_mode = "ripple"
 ```
 
-## Wireframe
+### Wireframe
 
 [[https://github.com/Kethku/neovide/blob/master/assets/Wireframe.gif]]
 
@@ -144,11 +147,11 @@ let g:neovide_cursor_vfx_mode = "ripple"
 let g:neovide_cursor_vfx_mode = "wireframe"
 ```
 
-# Particle Settings
+## Particle Settings
 
 Options for configuring the particle generation and behavior.
 
-## Particle Opacity
+### Particle Opacity
 
 ```
 let g:neovide_cursor_vfx_opacity=200.0
@@ -195,3 +198,10 @@ let g:neovide_cursor_vfx_particle_curl=1.0
 ```
 
 Sets the ... I guess curl. I believe it has something to do with how the particles rotate in the Railgun trail. Again, go bug @jonvaldes.
+
+# Command Arguments
+
+Neovide supports a few command line arguments for effecting things which couldn't be set using normal vim variables.
+
+
+
