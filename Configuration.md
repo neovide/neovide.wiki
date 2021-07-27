@@ -45,7 +45,7 @@ Neovide supports settings via global variables with a neovide prefix. They enabl
 let g:neovide_refresh_rate=140
 ```
 
-Setting `g:neovide_refresh_rate to a positive integer will set the refresh rate of the app. This is limited by the refresh rate of your physical hardware, but can be lowered to increase battery life.
+Setting `g:neovide_refresh_rate` to a positive integer will set the refresh rate of the app. This is limited by the refresh rate of your physical hardware, but can be lowered to increase battery life.
 
 ### Transparency
 
@@ -272,3 +272,12 @@ Runs neovim from inside wsl rather than as a normal executable.
 ```
 
 Enables the log file for debugging purposes. This will write a file next to the executable containing trace events which may help debug an issue.
+
+### Wayland client app id and X11 wm class
+
+```
+--wayland-app-id <wayland_app_id> or an environment variable called NEOVIDE_APP_ID
+--x11-wm-class <x11_wm_class> or and environment variable called NEOVIDE_WM_CLASS
+```
+
+On Linux/Unix, this alters the identification of the window to either X11 or the more modern Wayland, depending on what you are running on.
