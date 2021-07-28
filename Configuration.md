@@ -241,6 +241,12 @@ Prints details about neovide. This will be a help page eventually.
 
 This enables neovim's multigrid functionality which will also enable floating window blurred backgrounds and window animations. For now this is disabled due to some mouse input bugs upstream.
 
+### Frameless
+```
+--frameless or an environment variable named NEOVIDE_FRAMELESS
+```
+Neovide without decorations. NOTE: Window cannot be moved nor resized after this.
+
 ### Geometry
 
 ```
