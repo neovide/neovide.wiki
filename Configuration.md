@@ -4,6 +4,8 @@
     - [Transparency](#transparency)
     - [No Idle](#no-idle)
     - [Fullscreen](#fullscreen)
+  - [Input Settings](#input-settings)
+    - [Use Logo Key](#use-logo-key)
   - [Cursor Settings](#cursor-settings)
     - [Animation Length](#animation-length)
     - [Animation Trail Length](#animation-trail-length)
@@ -72,6 +74,16 @@ let g:neovide_fullscreen=v:true
 ```
 
 Setting `g:neovide_fullscreen` to a boolean value will set whether the app should take up the entire screen. This uses the so called "windowed fullscreen" mode that is sometimes used in games which want quick window switching.
+
+## Input Settings
+
+### Use Logo Key
+
+```
+let g:neovide_input_use_logo=v:true
+```
+
+Setting `g:neovide_input_use_logo` to a boolean value will change how logo key (also known as [super key](https://en.wikipedia.org/wiki/Super_key_(keyboard_button)), [command key](https://en.wikipedia.org/wiki/Command_key) or [windows key](https://en.wikipedia.org/wiki/Windows_key)) is handled, allowing all key combinations containing logo to be forwarded to neovim.
 
 ## Cursor Settings
 
