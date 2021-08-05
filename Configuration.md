@@ -4,6 +4,7 @@
     - [Transparency](#transparency)
     - [No Idle](#no-idle)
     - [Fullscreen](#fullscreen)
+    - [Remember Previous Window Size](#remember-previous-window-size)
   - [Input Settings](#input-settings)
     - [Use Logo Key](#use-logo-key)
   - [Cursor Settings](#cursor-settings)
@@ -75,7 +76,7 @@ let g:neovide_fullscreen=v:true
 
 Setting `g:neovide_fullscreen` to a boolean value will set whether the app should take up the entire screen. This uses the so called "windowed fullscreen" mode that is sometimes used in games which want quick window switching.
 
-### Remembering Previous Window Size
+### Remember Previous Window Size
 
 ```
 let neovide_remember_window_size = v:true
