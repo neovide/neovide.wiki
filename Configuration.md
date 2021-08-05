@@ -75,6 +75,14 @@ let g:neovide_fullscreen=v:true
 
 Setting `g:neovide_fullscreen` to a boolean value will set whether the app should take up the entire screen. This uses the so called "windowed fullscreen" mode that is sometimes used in games which want quick window switching.
 
+### Remembering Previous Window Size
+
+```
+let neovide_remember_window_size = v:true
+```
+
+Setting `g:neovide_remember_window_size` to a boolean value will determine whether window the window size from the previous session or the default size will be used on startup. The commandline option `--geometry` will take priority over this value.
+
 ## Input Settings
 
 ### Use Logo Key
