@@ -239,7 +239,7 @@ Neovide supports a few command line arguments for effecting things which couldn'
 ### Version
 
 ```
---version or -v
+--version or -V
 ```
 
 Prints the current version of neovide.
