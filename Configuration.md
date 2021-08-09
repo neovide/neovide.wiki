@@ -30,7 +30,7 @@
     - [Version](#version)
     - [Help](#help)
   - [Functionality](#functionality)
-    - [MultiGrid](#multiGrid)
+    - [Multigrid](#multigrid)
     - [Geometry](#geometry)
     - [Disowned](#disowned)
     - [WSL](#wsl)
