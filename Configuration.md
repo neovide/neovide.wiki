@@ -254,10 +254,10 @@ Prints details about neovide. This will be a help page eventually.
 
 ## Functionality
 
-### MultiGrid
+### Multigrid
 
 ```
---multiGrid or an environment variable declared named "NeovideMultiGrid"
+--multigrid or an environment variable declared named "NEOVIDE_MULTIGRID"
 ```
 
 This enables neovim's multigrid functionality which will also enable floating window blurred backgrounds and window animations. For now this is disabled due to some mouse input bugs upstream.
