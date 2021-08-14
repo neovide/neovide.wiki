@@ -276,13 +276,13 @@ Neovide without decorations. NOTE: Window cannot be moved nor resized after this
 
 Sets the initial neovide window size in characters.
 
-### Disowned
+### Nofork
 
 ```
---disowned
+--nofork
 ```
 
-Immediately launches a separate copy of neovide and exits. This disowns the app if it is owned by the console on some platforms.
+Do not detach process from terminal. (By default, neovide detaches itself from terminal, this flag disables detaching).
 
 ### WSL
 
