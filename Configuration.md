@@ -7,6 +7,8 @@
     - [Remember Previous Window Size](#remember-previous-window-size)
   - [Input Settings](#input-settings)
     - [Use Logo Key](#use-logo-key)
+    - [Touch Deadzone](#touch-deadzone)
+    - [Touch Drag Timeout](#touch-drag-timeout)
   - [Cursor Settings](#cursor-settings)
     - [Animation Length](#animation-length)
     - [Animation Trail Length](#animation-trail-length)
@@ -93,6 +95,22 @@ let g:neovide_input_use_logo=v:true
 ```
 
 Setting `g:neovide_input_use_logo` to a boolean value will change how logo key (also known as [super key](https://en.wikipedia.org/wiki/Super_key_(keyboard_button)), [command key](https://en.wikipedia.org/wiki/Command_key) or [windows key](https://en.wikipedia.org/wiki/Windows_key)) is handled, allowing all key combinations containing logo to be forwarded to neovim.
+
+### Touch Deadzone
+
+```
+let g:neovide_touch_deadzone=6.0
+```
+
+Setting `g:neovide_touch_deadzone` to a value equal or higher than 0.0 will set how many pixels the finger must move away from the start position when tapping on the screen for the touch to be interpreted as a scroll gesture. If the finger stayed in that area once lifted or the drag timeout happened, however, the touch will be interpreted as tap gesture and the cursor will move there. A value lower than 0.0 will cause this feature to be disabled and _all_ touch events will be interpreted as scroll gesture.
+
+### Touch Drag Timeout
+
+```
+let g:neovide_touch_drag_timeout=0.17
+```
+
+Setting `g:neovide_touch_drag_timeout` will affect how many seconds the cursor has to stay inside `g:neovide_touch_deadzone` in order to begin "dragging": Once started, the finger can be moved to another position in order to form a visual selection. If this happens too often accidentally to you, set this to a higher value like `0.3` or `0.7`.
 
 ## Cursor Settings
 
@@ -304,7 +322,7 @@ Enables the log file for debugging purposes. This will write a file next to the 
 
 ```
 --wayland-app-id <wayland_app_id> or an environment variable called NEOVIDE_APP_ID
---x11-wm-class <x11_wm_class> or and environment variable called NEOVIDE_WM_CLASS
+--x11-wm-class <x11_wm_class> or an environment variable called NEOVIDE_WM_CLASS
 ```
 
 On Linux/Unix, this alters the identification of the window to either X11 or the more modern Wayland, depending on what you are running on.
