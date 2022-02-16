@@ -310,6 +310,14 @@ Do not detach process from terminal. (By default, neovide detaches itself from t
 
 Runs neovim from inside wsl rather than as a normal executable.
 
+### NeoVim Binary
+
+```
+--neovim-bin
+```
+
+Sets where to find neovim's executable. If unset, neovide will try to find `nvim` on the `PATH` environment variable instead. If you're running a Unix-alike, be sure that binary has the executable permission bit set.
+
 ### Log File
 
 ```
