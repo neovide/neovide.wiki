@@ -37,6 +37,7 @@
     - [Disowned](#disowned)
     - [WSL](#wsl)
     - [Log File](#log-file)
+    - [NeoVim Binary](#neovim-binary)
 
 # Global Vim Settings
 
