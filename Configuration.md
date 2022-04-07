@@ -149,7 +149,7 @@ Enables or disables antialiasing of the cursor quad. Disabling may fix some curs
 ### Unfocused Outline Width
 
 ```
-let g:neovide_cursor_antialiasing=0.125
+let g:neovide_cursor_unfocused_outline_width=0.125
 ```
 
 Specify cursor outline width in `em`s. You probably want this to be a positive value less than 0.5. If the value is <=0 then the cursor will be invisible. This setting takes effect when the editor window is unfocused, at which time a block cursor will be rendered as an outline instead of as a full rectangle.
