@@ -74,10 +74,6 @@ let g:neovide_no_idle=v:true
 
 Setting `g:neovide_no_idle` to a boolean value will force neovide to redraw all the time. This can be a quick hack if animations appear to stop too early.
 
-### No Tabs
-
-
-
 ### Fullscreen
 
 ```
