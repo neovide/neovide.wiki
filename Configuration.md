@@ -32,9 +32,11 @@
   - [Information](#information)
     - [Version](#version)
     - [Help](#help)
-  - [Functionality](#functionality)
+  - [Functionality](#functionality-1)
     - [Multigrid](#multigrid)
     - [Geometry](#geometry)
+    - [Nofork](#nofork)
+    - [No Tabs](#no-tabs)
     - [Disowned](#disowned)
     - [WSL](#wsl)
     - [Log File](#log-file)
@@ -71,6 +73,10 @@ let g:neovide_no_idle=v:true
 ```
 
 Setting `g:neovide_no_idle` to a boolean value will force neovide to redraw all the time. This can be a quick hack if animations appear to stop too early.
+
+### No Tabs
+
+
 
 ### Fullscreen
 
@@ -311,6 +317,16 @@ Sets the initial neovide window size in characters.
 ```
 
 Do not detach process from terminal. (By default, neovide detaches itself from terminal, this flag disables detaching).
+
+### No Tabs
+
+```
+--notabs
+```
+
+By default, Neovide opens files given directly to Neovide (not NeoVim through `--`!) in multiple tabs to avoid confusing new users. The option disables that and makes multiple given files to normal buffers.
+
+Note: Even if files are opened in tabs, they're buffers anyways. It's just about them being visible or not.
 
 ### WSL
 
