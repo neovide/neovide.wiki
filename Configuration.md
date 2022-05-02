@@ -5,6 +5,7 @@
     - [No Idle](#no-idle)
     - [Fullscreen](#fullscreen)
     - [Remember Previous Window Size](#remember-previous-window-size)
+    - [Performance Profiler](#profiler)
   - [Input Settings](#input-settings)
     - [Use Logo Key](#use-logo-key)
     - [Touch Deadzone](#touch-deadzone)
@@ -89,6 +90,14 @@ let g:neovide_remember_window_size = v:true
 ```
 
 Setting `g:neovide_remember_window_size` to a boolean value will determine whether the window size from the previous session or the default size will be used on startup. The commandline option `--geometry` will take priority over this value.
+
+### Profiler
+
+```
+let g:neovide_profiler = v:false
+```
+
+Setting this to `v:true` enables the profiler, which shows a frametime graph in the upper left corner.
 
 ## Input Settings
 
