@@ -2,6 +2,7 @@
   - [Functionality](#functionality)
     - [Refresh Rate](#refresh-rate)
     - [Transparency](#transparency)
+    - [Floating Blur Amount](#floating-blur-amount)
     - [No Idle](#no-idle)
     - [Fullscreen](#fullscreen)
     - [Remember Previous Window Size](#remember-previous-window-size)
@@ -66,6 +67,17 @@ let g:neovide_transparency=0.8
 [[https://github.com/Kethku/neovide/blob/main/assets/Transparency.png]]
 
 Setting `g:neovide_transparency` to a value between 0.0 and 1.0 will set the opacity of the window to that value.
+
+### Floating Blur Amount
+
+```
+let g:neovide_floating_blur_amount_x = 2.0
+let g:neovide_floating_blur_amount_y = 2.0
+```
+
+Available since 0.9.
+
+Setting `g:neovide_floating_blur_amount_x` and `g:neovide_floating_blur_amount_y` controls the blur radius on the respective axis for floating windows.
 
 ### No Idle
 
