@@ -3,6 +3,7 @@
     - [Refresh Rate](#refresh-rate)
     - [Transparency](#transparency)
     - [Floating Blur Amount](#floating-blur-amount)
+    - [Scroll Animation Length](#scroll-animation-length)
     - [No Idle](#no-idle)
     - [Fullscreen](#fullscreen)
     - [Remember Previous Window Size](#remember-previous-window-size)
@@ -78,6 +79,14 @@ let g:neovide_floating_blur_amount_y = 2.0
 Available since 0.9.
 
 Setting `g:neovide_floating_blur_amount_x` and `g:neovide_floating_blur_amount_y` controls the blur radius on the respective axis for floating windows.
+
+### Scroll Animation Length
+
+```
+let g:neovide_scroll_animation_length = 0.3
+```
+
+Sets how long the scroll animation takes to complete, measured in seconds.
 
 ### No Idle
 
