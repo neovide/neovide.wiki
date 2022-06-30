@@ -10,6 +10,7 @@
     - [Performance Profiler](#profiler)
   - [Input Settings](#input-settings)
     - [Use Logo Key](#use-logo-key)
+    - [(macOS only) Alt is Meta](#macos-alt-is-meta)
     - [Touch Deadzone](#touch-deadzone)
     - [Touch Drag Timeout](#touch-drag-timeout)
   - [Cursor Settings](#cursor-settings)
@@ -129,6 +130,16 @@ let g:neovide_input_use_logo=v:true
 ```
 
 Setting `g:neovide_input_use_logo` to a boolean value will change how logo key (also known as [super key](https://en.wikipedia.org/wiki/Super_key_(keyboard_button)), [command key](https://en.wikipedia.org/wiki/Command_key) or [windows key](https://en.wikipedia.org/wiki/Windows_key)) is handled, allowing all key combinations containing logo to be forwarded to neovim.
+
+### macOS Alt is Meta
+
+```
+let g:neovide_input_macos_alt_is_meta=v:false
+```
+
+Unreleased yet.
+
+Interprets <kbd>Alt</kbd> + <kbd>whatever</kbd> actually as `<M-whatever>`, instead of sending the actual special character to Neovim.
 
 ### Touch Deadzone
 
