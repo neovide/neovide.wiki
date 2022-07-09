@@ -1,5 +1,6 @@
 - [Global Vim Settings](#global-vim-settings)
   - [Functionality](#functionality)
+    - [Hello, is this Neovide?](#hello-is-this-neovide)
     - [Refresh Rate](#refresh-rate)
     - [Transparency](#transparency)
     - [Floating Blur Amount](#floating-blur-amount)
@@ -51,6 +52,16 @@
 Neovide supports settings via global variables with a neovide prefix. They enable configuring many parts of the editor and support dynamically changing them at runtime.
 
 ## Functionality
+
+### Hello, is this Neovide?
+
+Not really a configuration option, but `g:neovide` only exists and is set to `v:true` if this Neovim is in Neovide. It's not set else. Useful for configuring things only for Neovide in your `init.vim`:
+
+```vim
+if exists("g:neovide")
+    " Put anything you want to happen only in Neovide here
+endif
+```
 
 ### Refresh Rate
 
