@@ -179,7 +179,7 @@ Setting `g:neovide_touch_drag_timeout` will affect how many seconds the cursor h
 let g:neovide_cursor_animation_length=0.13
 ```
 
-Setting `g:neovide_cursor_animation_length` determines the time it takes for the cursor to complete it's animation in seconds.
+Setting `g:neovide_cursor_animation_length` determines the time it takes for the cursor to complete it's animation in seconds. Set to `0` to disable.
 
 ### Animation Trail Length
 
@@ -211,6 +211,14 @@ Specify cursor outline width in `em`s. You probably want this to be a positive v
 ## Cursor Particles
 
 There are a number of vfx modes you can enable which produce particles behind the cursor. These are enabled by setting `g:neovide_cursor_vfx_mode` to one of the following constants.
+
+### None at all
+
+```
+let g:neovide_cursor_vfx_mode = ""
+```
+
+The default, no particles at all.
 
 ### Railgun
 
