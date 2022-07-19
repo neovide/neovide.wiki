@@ -77,7 +77,7 @@ Setting `g:neovide_refresh_rate` to a positive integer will set the refresh rate
 let g:neovide_transparency=0.8
 ```
 
-[[https://github.com/Kethku/neovide/blob/main/assets/Transparency.png]]
+[[https://github.com/neovide/neovide/blob/main/assets/Transparency.png]]
 
 Setting `g:neovide_transparency` to a value between 0.0 and 1.0 will set the opacity of the window to that value.
 
@@ -172,8 +172,8 @@ Setting `g:neovide_touch_drag_timeout` will affect how many seconds the cursor h
 
 ### Animation Length
 
-[[https://github.com/Kethku/neovide/blob/main/assets/ShortCursorAnimationLength.gif]]
-[[https://github.com/Kethku/neovide/blob/main/assets/LongCursorAnimationLength.gif]]
+[[https://github.com/neovide/neovide/blob/main/assets/ShortCursorAnimationLength.gif]]
+[[https://github.com/neovide/neovide/blob/main/assets/LongCursorAnimationLength.gif]]
 
 ```
 let g:neovide_cursor_animation_length=0.13
@@ -183,8 +183,8 @@ Setting `g:neovide_cursor_animation_length` determines the time it takes for the
 
 ### Animation Trail Length
 
-[[https://github.com/Kethku/neovide/blob/main/assets/ShortCursorTrailLength.gif]]
-[[https://github.com/Kethku/neovide/blob/main/assets/LongCursorTrailLength.gif]]
+[[https://github.com/neovide/neovide/blob/main/assets/ShortCursorTrailLength.gif]]
+[[https://github.com/neovide/neovide/blob/main/assets/LongCursorTrailLength.gif]]
 
 ```
 let g:neovide_cursor_trail_length=0.8
@@ -222,7 +222,7 @@ The default, no particles at all.
 
 ### Railgun
 
-[[https://github.com/Kethku/neovide/blob/main/assets/Railgun.gif]]
+[[https://github.com/neovide/neovide/blob/main/assets/Railgun.gif]]
 
 ```
 let g:neovide_cursor_vfx_mode = "railgun"
@@ -230,7 +230,7 @@ let g:neovide_cursor_vfx_mode = "railgun"
 
 ### Torpedo
 
-[[https://github.com/Kethku/neovide/blob/main/assets/Torpedo.gif]]
+[[https://github.com/neovide/neovide/blob/main/assets/Torpedo.gif]]
 
 ```
 let g:neovide_cursor_vfx_mode = "torpedo"
@@ -238,7 +238,7 @@ let g:neovide_cursor_vfx_mode = "torpedo"
 
 ### Pixiedust
 
-[[https://github.com/Kethku/neovide/blob/main/assets/Pixiedust.gif]]
+[[https://github.com/neovide/neovide/blob/main/assets/Pixiedust.gif]]
 
 ```
 let g:neovide_cursor_vfx_mode = "pixiedust"
@@ -246,7 +246,7 @@ let g:neovide_cursor_vfx_mode = "pixiedust"
 
 ### Sonic Boom
 
-[[https://github.com/Kethku/neovide/blob/main/assets/Sonicboom.gif]]
+[[https://github.com/neovide/neovide/blob/main/assets/Sonicboom.gif]]
 
 ```
 let g:neovide_cursor_vfx_mode = "sonicboom"
@@ -254,7 +254,7 @@ let g:neovide_cursor_vfx_mode = "sonicboom"
 
 ### Ripple
 
-[[https://github.com/Kethku/neovide/blob/main/assets/Ripple.gif]]
+[[https://github.com/neovide/neovide/blob/main/assets/Ripple.gif]]
 
 ```
 let g:neovide_cursor_vfx_mode = "ripple"
@@ -262,7 +262,7 @@ let g:neovide_cursor_vfx_mode = "ripple"
 
 ### Wireframe
 
-[[https://github.com/Kethku/neovide/blob/main/assets/Wireframe.gif]]
+[[https://github.com/neovide/neovide/blob/main/assets/Wireframe.gif]]
 
 ```
 let g:neovide_cursor_vfx_mode = "wireframe"
