@@ -13,3 +13,39 @@ This is handled through the `guifont` option, settable through Neovim. It's tech
   - `i` — Sets the font _italic_.
 
 By the way, the default font used is Fira Code at size 14.
+
+## Is there any way to use <kbd>Ctrl</kbd> and <kbd>+</kbd>/<kbd>-</kbd> to configure the font size at runtime?
+
+Not directly in Neovide, but configurable if you want so. A way to accomplish that in Lua would be:
+
+```lua
+vim.g.gui_font_default_size = 12
+vim.g.gui_font_size = vim.g.gui_font_default_size
+vim.g.gui_font_face = "Fira Code Retina"
+
+RefreshGuiFont = function()
+  vim.opt.guifont = string.format("%s:h%s",vim.g.gui_font_face, vim.g.gui_font_size)
+end
+
+ResizeGuiFont = function(delta)
+  vim.g.gui_font_size = vim.g.gui_font_size + delta
+  RefreshGuiFont()
+end
+
+ResetGuiFont = function()
+  vim.g.gui_font_size = vim.g.gui_font_default_size
+  RefreshGuiFont()
+end
+
+-- Call function on startup to set default value
+ResetGuiFont()
+
+-- Keymaps
+
+local opts = { noremap = true, silent = true }
+
+vim.keymap.set({'n', 'i'}, "<C-+>", function() ResizeGuiFont(1)  end, opts)
+vim.keymap.set({'n', 'i'}, "<C-->", function() ResizeGuiFont(-1) end, opts)
+```
+
+Credits to [0x0013 here](https://github.com/neovide/neovide/issues/1301#issuecomment-1119370546).
