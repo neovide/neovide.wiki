@@ -8,8 +8,8 @@ This is handled through the `guifont` option, settable through Neovim. It's tech
 - Use `:set guifont=*` to open up a window showing what fonts are accessible by Neovide, hit `Enter` on one to apply it **temporarily**.
 - Spaces (` `) in the font name are a bit difficult to write, either use underscores (`_`) or escape them (`\ `).
 - The font options Neovide supports at the moment are:
-		- `hXX` — Set the font size to `XX`, can be any (even non-two-digit) number or even a floating point number.
-		- `b` — Sets the font **bold**.
-		- `i` — Sets the font _italic_.
+  - `hXX` — Set the font size to `XX`, can be any (even non-two-digit) number or even a floating point number.
+  - `b` — Sets the font **bold**.
+  - `i` — Sets the font _italic_.
 
 By the way, the default font used is Fira Code at size 14.
