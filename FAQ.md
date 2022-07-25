@@ -4,7 +4,7 @@ Commonly asked questions, or just explanations/elaborations on stuff.
 
 This is handled through the `guifont` option, settable through Neovim. It's technically documented in `:h guifont` (type this in Neovim), though some things are misleading there, so here we do what's discouraged and try to document it ourselves:
 
-- The basic format is `IBM_Plex_Mono,Hack,Noto_Color_Emoji,:option1:option2`. You can use arbitrarily many "font fallbacks" (`Hack` and `Noto_Color_Emoji` "help out" if `IBM_Plex_Mono` doesn't define a character), and arbitrarily many options. Though please note that _first_ all fonts are defined, _then_ all options, the options apply "globally".
+- The basic format is `IBM_Plex_Mono,Hack,Noto_Color_Emoji:option1:option2`. You can use arbitrarily many "font fallbacks" (`Hack` and `Noto_Color_Emoji` "help out" if `IBM_Plex_Mono` doesn't define a character), and arbitrarily many options. Though please note that _first_ all fonts are defined, _then_ all options, the options apply "globally".
 - Use `:set guifont=*` to open up a window showing what fonts are accessible by Neovide, hit `Enter` on one to apply it **temporarily**.
 - Spaces (` `) in the font name are a bit difficult to write, either use underscores (`_`) or escape them (`\ `).
 - The font options Neovide supports at the moment are:
